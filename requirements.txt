@@ -1,0 +1,8 @@
+numpy
+pandas
+requests
+pillow
+scikit-image
+scikit-learn
+matplotlib
+tqdm
